@@ -1,8 +1,9 @@
 # bastionado-aws-practica
 Documentación para la práctica de bastionado.
 
-[documentación en sucio](docs/draft.md)
-[documentación en limpio](docs/draft.md)
+- [documentación en sucio](docs/draft.md)
+
+- [documentación en limpio](docs/final.md)
 
 *tree*
 ```
